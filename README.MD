@@ -9,7 +9,7 @@ RV32I_DEC_PROJECT/
 ├── RV32I/            # RTL source files (decoder module)
 ├── TESTBENCH/             # Testbench files
 ├── sim_tb.v            # Simulation scripts / waveforms
-├── docs/           # Diagrams  for referring the interference of all the units
+├── DATAPATH/           # Diagrams  for referring the interference of all the units
 └── README.md
 ```
 FILES WITH DVP IS THE DIGITAL VAULT PIN WHICH IS THE EXTENSION OF MY PROJECT IN WHICH USING THE ABOVE RISC-V SINGLE CYCLE PROCESSOR WE PERFORM THE OPERATION OF THE DIGITAL VAULT PIN
